@@ -98,6 +98,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [DragonBonesCSharp](https://github.com/DragonBones/DragonBonesCSharp) - DragonBones C# Runtime
 * [Spine Runtimes](https://github.com/EsotericSoftware/spine-runtimes) - Collection of Spine runtimes including with Unity3d version.
 * [UnityVoxelTools](https://github.com/meniku/UnityVoxelTools) - Collection of Voxel Utilities for Unity
+* [SpriteStudio Player for Unity](https://github.com/cri-middleware/SSPlayerForUnity) - Plays SpriteStudio animations in Unity (URP and Built-in) with an importer for .sspj projects, no code needed. [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.
 
 ### 3D Bones / IK
 * [EZSoftBone](https://github.com/EZhex1991/EZSoftBone) - A simple kinetic simulator for Unity, you can use it to simulate hair/tail/breast/skirt and other soft objects
