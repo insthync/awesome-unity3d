@@ -934,6 +934,7 @@ A gc-free closure implementation for unity
 
 ### Creation Tools
 
+* [Almighty](https://almighty.you/glb-to-fbx) - Free browser GLB/OBJ/VRM to binary FBX 7.4 converter (with embedded PBR textures, skeletons, blend shapes, and animations for Unity) and GLB compressor, plus AI text/photo-to-3D Studio (Freemium).
 * [Aseprite](https://www.aseprite.org/) - Animated sprite editor & pixel art tool.
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
