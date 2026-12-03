@@ -175,6 +175,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [trimmer](https://github.com/sttz/trimmer) - An editor, build and player configuration framework for the Unity game engine.
 * [Unity-GitHub-Build-Automation](https://github.com/TolinSimpson/Unity-GitHub-Build-Automation/tree/main) - Automate desktop builds & release to GitHub, with update checker, signing & installer generation.
 * [Builds-Manager](https://github.com/SkS-GameDev/Builds-Manager) - A tool to accelerate game build creation for multiple platforms and simplify Scripting Define Symbols across builds
+* [unitycn](https://github.com/wang1559458306/unitycn) - Download Unity 6/7 editors and build modules in mainland China without a VPN; bypasses the Unity CDN region redirect with public APIs and chunked concurrent downloads.
 
 ### Camera
 * [Unity Pixel Camera](https://github.com/ChemiKhazi/UnityPixelCamera) - A resolution independent pixel perfect camera for Unity
