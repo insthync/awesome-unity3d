@@ -934,6 +934,7 @@ A gc-free closure implementation for unity
 
 ### Creation Tools
 
+* [Animate4Me](https://animate4me.com/) - Web tool that turns a text prompt or an image into a ready Spine 4.2 2D animation (skeleton.json, atlas and texture) for game symbols, objects and characters; plays in Unity with the official spine-unity runtime (Paid).
 * [Aseprite](https://www.aseprite.org/) - Animated sprite editor & pixel art tool.
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
