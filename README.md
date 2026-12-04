@@ -741,6 +741,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity) - Google Play Games plugin for Unity
 * [Playerloop](https://github.com/playerloop/playerloop-unity) - The fastest way to start collecting bug reports from your players.
 * [Aptabase](https://github.com/aptabase/aptabase-unity) - Open Source, Privacy-first and lightweight analytics for Unity Games.
+* [Manalens](https://github.com/manalens/manalens-unity) - Game analytics for Unity: sessions, game events, errors, crashes, offline queue, and consent. No dependencies.
 * [LogBrew Unity](https://github.com/LogBrewCo/sdk/tree/main/unity/logbrew-unity) - Open-source UPM package that reports exceptions with breadcrumbs, logs, and traces from games to LogBrew, which has a free plan.
 
 ### Sounds
