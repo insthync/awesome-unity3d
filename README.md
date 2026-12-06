@@ -759,6 +759,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 ### Terrain
 * [MightyTerrainMesh](https://github.com/jinsek/MightyTerrainMesh) - A Unity Plugin for Converting Terrain 2 Mesh & Terrain 2 Data for Runtime Virtual Texture.
 * [Unity--voxel-terrain-generator](https://github.com/michalczemierowski/Unity--voxel-terrain-generator) - 3D game with procedural world made of cubes. (world generation/mesh creation/physx baking is multi threaded)
+* [TerraKit](https://github.com/khanglvm/terrakit) - MIT-licensed 16-bit hydraulically eroded terrain heightmaps (.r16 & 16-bit PNG), pixel-aligned RGBA splatmaps, tangent normal maps, and Unity Terrain height metadata with an interactive WebGL2 previewer.
 
 ### Timeline
 * [SpineTimeline](https://github.com/5argon/SpineTimeline) - Animate SkeletonAnimation or SkeletonGraphic with Unity's Timeline
