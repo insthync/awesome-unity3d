@@ -940,6 +940,7 @@ A gc-free closure implementation for unity
 
 ### Creation Tools
 
+* [Animate4Me](https://animate4me.com/) - Web tool that turns a text prompt or an image into a ready Spine 4.2 2D animation (skeleton.json, atlas and texture) for game symbols, objects and characters; plays in Unity with the official spine-unity runtime (Paid).
 * [Almighty](https://almighty.you/glb-to-fbx) - Free browser GLB/OBJ/VRM to binary FBX 7.4 converter (with embedded PBR textures, skeletons, blend shapes, and animations for Unity) and GLB compressor, plus AI text/photo-to-3D Studio (Freemium).
 * [Aseprite](https://www.aseprite.org/) - Animated sprite editor & pixel art tool.
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
