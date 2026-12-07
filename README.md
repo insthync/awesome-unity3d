@@ -581,6 +581,7 @@ Custom Nav Mesh Avoidance to replace default one in Unity.
 * [unity3d-store](https://github.com/soomla/unity3d-store) - Unity in-app purchase & virtual economy library. Part of The SOOMLA Framework - for game design, economy modeling and faster development.
 * [Google Mobile Ads Unity Plugin](https://github.com/googleads/googleads-mobile-unity) - Official Unity Plugin for the Google Mobile Ads SDK
 * [unity-admob-ads](https://github.com/satisvizion/unity-admob-ads) - Open-source (MIT) async wrapper for the Google Mobile Ads Unity plugin: rewarded, interstitial and banner, UMP consent, pacing, editor mock.
+* [Moonetix Offerwall for Unity](https://github.com/moonetix/moonetix-unity) - UPM package (also on OpenUPM) that opens the Moonetix offerwall on Android and iOS from a single-use server token, with automatic Gradle and Xcode setup, for Unity 2022.3 and Unity 6.
 
 ### Networking
 * [PurrNet](https://github.com/PurrNet/PurrNet) - A Purrfect Unity Networking Solution
