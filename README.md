@@ -148,6 +148,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [Materialize](https://github.com/BoundingBoxSoftware/Materialize) - Materialize is a program for converting images to materials for use in video games and whatnot
 * [Unity Psd Importer](https://github.com/ChemiKhazi/UnityPsdImporter) - Advanced PSD importer for Unity3D
 * [StableDiffusionUnityTools](https://github.com/KonH/StableDiffusionUnityTools) - Editor assets generation via Stable Diffusion
+* [Unity UI Exporter for Affinity](https://github.com/matbcontrol/affinity-ui-exporter) - Affinity (by Canva) designs to Unity UI (uGUI) prefabs with live TextMeshPro text
 
 ### Asset Bundle / Addressable Assets
 * [YooAsset](https://github.com/tuyoogame/YooAsset) - unity3d resources management system
