@@ -148,6 +148,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [Materialize](https://github.com/BoundingBoxSoftware/Materialize) - Materialize is a program for converting images to materials for use in video games and whatnot
 * [Unity Psd Importer](https://github.com/ChemiKhazi/UnityPsdImporter) - Advanced PSD importer for Unity3D
 * [StableDiffusionUnityTools](https://github.com/KonH/StableDiffusionUnityTools) - Editor assets generation via Stable Diffusion
+* [Unity UI Exporter for Affinity](https://github.com/matbcontrol/affinity-ui-exporter) - Affinity (by Canva) designs to Unity UI (uGUI) prefabs with live TextMeshPro text
 
 ### Asset Bundle / Addressable Assets
 * [YooAsset](https://github.com/tuyoogame/YooAsset) - unity3d resources management system
@@ -175,6 +176,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [trimmer](https://github.com/sttz/trimmer) - An editor, build and player configuration framework for the Unity game engine.
 * [Unity-GitHub-Build-Automation](https://github.com/TolinSimpson/Unity-GitHub-Build-Automation/tree/main) - Automate desktop builds & release to GitHub, with update checker, signing & installer generation.
 * [Builds-Manager](https://github.com/SkS-GameDev/Builds-Manager) - A tool to accelerate game build creation for multiple platforms and simplify Scripting Define Symbols across builds
+* [unitycn](https://github.com/wang1559458306/unitycn) - Download Unity 6/7 editors and build modules in mainland China without a VPN; bypasses the Unity CDN region redirect with public APIs and chunked concurrent downloads.
 
 ### Camera
 * [Unity Pixel Camera](https://github.com/ChemiKhazi/UnityPixelCamera) - A resolution independent pixel perfect camera for Unity
@@ -580,6 +582,7 @@ Custom Nav Mesh Avoidance to replace default one in Unity.
 * [unity3d-store](https://github.com/soomla/unity3d-store) - Unity in-app purchase & virtual economy library. Part of The SOOMLA Framework - for game design, economy modeling and faster development.
 * [Google Mobile Ads Unity Plugin](https://github.com/googleads/googleads-mobile-unity) - Official Unity Plugin for the Google Mobile Ads SDK
 * [unity-admob-ads](https://github.com/satisvizion/unity-admob-ads) - Open-source (MIT) async wrapper for the Google Mobile Ads Unity plugin: rewarded, interstitial and banner, UMP consent, pacing, editor mock.
+* [Moonetix Offerwall for Unity](https://github.com/moonetix/moonetix-unity) - UPM package (also on OpenUPM) that opens the Moonetix offerwall on Android and iOS from a single-use server token, with automatic Gradle and Xcode setup, for Unity 2022.3 and Unity 6.
 
 ### Networking
 * [PurrNet](https://github.com/PurrNet/PurrNet) - A Purrfect Unity Networking Solution
@@ -741,6 +744,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity) - Google Play Games plugin for Unity
 * [Playerloop](https://github.com/playerloop/playerloop-unity) - The fastest way to start collecting bug reports from your players.
 * [Aptabase](https://github.com/aptabase/aptabase-unity) - Open Source, Privacy-first and lightweight analytics for Unity Games.
+* [Manalens](https://github.com/manalens/manalens-unity) - Game analytics for Unity: sessions, game events, errors, crashes, offline queue, and consent. No dependencies.
 * [LogBrew Unity](https://github.com/LogBrewCo/sdk/tree/main/unity/logbrew-unity) - Open-source UPM package that reports exceptions with breadcrumbs, logs, and traces from games to LogBrew, which has a free plan.
 
 ### Sounds
@@ -759,6 +763,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 ### Terrain
 * [MightyTerrainMesh](https://github.com/jinsek/MightyTerrainMesh) - A Unity Plugin for Converting Terrain 2 Mesh & Terrain 2 Data for Runtime Virtual Texture.
 * [Unity--voxel-terrain-generator](https://github.com/michalczemierowski/Unity--voxel-terrain-generator) - 3D game with procedural world made of cubes. (world generation/mesh creation/physx baking is multi threaded)
+* [TerraKit](https://github.com/khanglvm/terrakit) - MIT-licensed 16-bit hydraulically eroded terrain heightmaps (.r16 & 16-bit PNG), pixel-aligned RGBA splatmaps, tangent normal maps, and Unity Terrain height metadata with an interactive WebGL2 previewer.
 
 ### Timeline
 * [SpineTimeline](https://github.com/5argon/SpineTimeline) - Animate SkeletonAnimation or SkeletonGraphic with Unity's Timeline
@@ -771,6 +776,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [TweenPlayables](https://github.com/AnnulusGames/TweenPlayables) - Tween Animation Library for Unity Timeline
 * [LeanTween](https://github.com/dentedpixel/LeanTween) - LeanTween is an efficient animation engine for Unity
 * [GoKit](https://github.com/prime31/GoKit) - Lightweight tween library for Unity
+* [MeatMotion](https://github.com/Garume/MeatMotion) - Fast, seekable tween and sequence library with a LitMotion-compatible API. Open source under MIT
 * [Uween](https://github.com/beinteractive/Uween) - Lightweight tween library for Unity
 * [ZestKit](https://github.com/prime31/ZestKit) - Tween library for Unity. The best of GoKit and GoKitLite combined in an easy to use API
 * [Animation-Sequencer](https://github.com/brunomikoski/Animation-Sequencer) - A visual tool that allows you to create animated sequences of tweens and tweak them on editor time.
@@ -935,6 +941,7 @@ A gc-free closure implementation for unity
 ### Creation Tools
 
 * [Animate4Me](https://animate4me.com/) - Web tool that turns a text prompt or an image into a ready Spine 4.2 2D animation (skeleton.json, atlas and texture) for game symbols, objects and characters; plays in Unity with the official spine-unity runtime (Paid).
+* [Almighty](https://almighty.you/glb-to-fbx) - Free browser GLB/OBJ/VRM to binary FBX 7.4 converter (with embedded PBR textures, skeletons, blend shapes, and animations for Unity) and GLB compressor, plus AI text/photo-to-3D Studio (Freemium).
 * [Aseprite](https://www.aseprite.org/) - Animated sprite editor & pixel art tool.
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
