@@ -775,6 +775,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [TweenPlayables](https://github.com/AnnulusGames/TweenPlayables) - Tween Animation Library for Unity Timeline
 * [LeanTween](https://github.com/dentedpixel/LeanTween) - LeanTween is an efficient animation engine for Unity
 * [GoKit](https://github.com/prime31/GoKit) - Lightweight tween library for Unity
+* [MeatMotion](https://github.com/Garume/MeatMotion) - Fast, seekable tween and sequence library with a LitMotion-compatible API. Open source under MIT
 * [Uween](https://github.com/beinteractive/Uween) - Lightweight tween library for Unity
 * [ZestKit](https://github.com/prime31/ZestKit) - Tween library for Unity. The best of GoKit and GoKitLite combined in an easy to use API
 * [Animation-Sequencer](https://github.com/brunomikoski/Animation-Sequencer) - A visual tool that allows you to create animated sequences of tweens and tweak them on editor time.
