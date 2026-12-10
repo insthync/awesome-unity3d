@@ -961,6 +961,7 @@ A gc-free closure implementation for unity
 * [Unity Package Manager 2018.3+](https://blogs.unity3d.com/2018/05/09/unity-packages-life-cycle/)
 * [Cracked Ice Shader](https://80.lv/articles/how-to-build-cracked-ice-in-material-editor/)
 * [Unity-Addressable](https://github.com/Wenrong274/Unity-Addressable)
+* [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/car-controller/unity/) - Free documentation on vehicle physics for building your own raycast car controller in Unity: suspension, tire grip, steering, engine, gearbox, brakes, drifting and driving assists, each with the formulas, interactive demos and code.
 
 ## Books
 * [Game Programming Patterns](http://gameprogrammingpatterns.com/) Free and Paid available
