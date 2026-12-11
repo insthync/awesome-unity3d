@@ -570,6 +570,7 @@ Custom Nav Mesh Avoidance to replace default one in Unity.
 * [Harmony](https://github.com/pardeike/Harmony) - A library for patching, replacing and decorating .NET and Mono methods during runtime.
 * [dnSpy](https://github.com/0xd4d/dnSpy) - .NET debugger and assembly editor.
 * [ILSpy](https://github.com/icsharpcode/ILSpy) - .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
+* [XRef](https://github.com/alex09x/xref) - Command-line decompiler for IL2CPP and Mono builds: names methods, fields and strings from global-metadata.dat, prints class layouts and pseudo-C/C#.
 * [AssetStudio](https://github.com/Perfare/AssetStudio) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
 * [UtinyRipper](https://github.com/mafaca/UtinyRipper) - GUI and API library for working with Engine assets, serialized and bundle files.
 * [MelonLoader](https://github.com/LavaGang/MelonLoader) - The World's First Universal Mod Loader for Unity Games that is Compatible with both Il2Cpp and Mono.
