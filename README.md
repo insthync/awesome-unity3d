@@ -933,6 +933,7 @@ A gc-free closure implementation for unity
 * [Free Game Dev Assets](https://tmhsdigital.github.io/Free-Game-Dev-Assets/) - Catalog of free game assets and tools, each licence quoted from its source and dated, with a filter for what works in Unity.
 * [Game Dev Market](https://www.gamedevmarket.net/)
 * [HyperCodeStore](https://hyper-code-store.com/) - Marketplace for complete Unity game templates and editor tools sold with full C# source; listings are human-reviewed.
+* [JadeRealms](https://3dmodelhub.io/models/?source=jaderealms) - Free static GLB props, buildings and vegetation with browser previews and Blender sources where listed; AI-assisted assets under custom commercial-use terms.
 * [Kenney](https://kenney.nl/assets) - Free 2D, 3D, and Audio assets for personal and commercial use.
 * [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game development (art, audio, code, production).
 * [Open Game Art](https://opengameart.org/)
