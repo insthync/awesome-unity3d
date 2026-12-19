@@ -149,6 +149,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [Unity Psd Importer](https://github.com/ChemiKhazi/UnityPsdImporter) - Advanced PSD importer for Unity3D
 * [StableDiffusionUnityTools](https://github.com/KonH/StableDiffusionUnityTools) - Editor assets generation via Stable Diffusion
 * [Unity UI Exporter for Affinity](https://github.com/matbcontrol/affinity-ui-exporter) - Affinity (by Canva) designs to Unity UI (uGUI) prefabs with live TextMeshPro text
+* [Synth Texture Map Generator](https://github.com/ibrahiimbas/synth-texture-map-generator) - Unity Editor tool that generates normal, smoothness, occlusion and metallic maps from a single texture, with a live lit preview.
 
 ### Asset Bundle / Addressable Assets
 * [YooAsset](https://github.com/tuyoogame/YooAsset) - unity3d resources management system
