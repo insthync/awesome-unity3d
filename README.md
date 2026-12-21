@@ -140,6 +140,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [obfuz](https://github.com/focus-creative-games/obfuz) - A powerful open-source code obfuscation plugin for Unity
 * [Ether-Uprotector](https://github.com/Ether2023/Ether-Uprotector)
 * [SafeValues](https://github.com/ookii-tsuki/SafeValues) - A simple Unity library for cheating prevention
+* [memward](https://github.com/amandykovxd/memward) - Client-side anti-tamper for Unity: masked values that detect memory edits, HMAC-signed saves, speedhack detection
 
 ### Art Tools
 * [XdUnityUI](https://github.com/itouh2-i0plus/XdUnityUI) - AdobeXd to UnityUI converter
