@@ -953,6 +953,7 @@ A gc-free closure implementation for unity
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
 * [Mixamo](https://www.mixamo.com/) - Free to use animation mixing tool with free animations. Not allowed to use in open source projects.
+* [Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite) - Browser tool for generating character sprites, pixel art scenes and animation frames from text prompts (Freemium).
 
 ### Audio
 
