@@ -635,6 +635,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [open-netcode](https://github.com/polartron/open-netcode) - Open Netcode is a feature rich networking package for Unity DOTS.
 * [EntityNetworkingSystems](https://github.com/AncientEntity/EntityNetworkingSystems) - A networking framework for Unity.
 * [promul](https://github.com/jacksonrakena/promul) - An open-source networking & relay implementation for Unity Netcode for GameObjects
+* [SplatterVault Unity SDK](https://github.com/splattervault/unity-sdk) - Start, claim and stop dedicated game servers per match (warm pools, about 20 regions, browser wss), plus player sign-in, player data and a store. Includes a Unity Matchmaker allocator (Cloud Code).
 
 ### Node Graph
 * [xNode](https://github.com/Siccity/xNode) - Lets you view and edit node graphs inside Unity
