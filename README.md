@@ -953,6 +953,7 @@ A gc-free closure implementation for unity
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
 * [Mixamo](https://www.mixamo.com/) - Free to use animation mixing tool with free animations. Not allowed to use in open source projects.
+* [SpriteSheetGen](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser tools that convert GIF and MP4/WebM clips into uniform 2D sprite sheets, slice sheets back into transparent GIFs and pack PNG frames into an atlas with JSON frame data; nothing is uploaded, and the regular PNG grids import straight into the Sprite Editor in Multiple mode (AI generator is freemium).
 
 ### Audio
 
