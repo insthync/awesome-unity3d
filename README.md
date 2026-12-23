@@ -140,6 +140,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [obfuz](https://github.com/focus-creative-games/obfuz) - A powerful open-source code obfuscation plugin for Unity
 * [Ether-Uprotector](https://github.com/Ether2023/Ether-Uprotector)
 * [SafeValues](https://github.com/ookii-tsuki/SafeValues) - A simple Unity library for cheating prevention
+* [memward](https://github.com/amandykovxd/memward) - Client-side anti-tamper for Unity: masked values that detect memory edits, HMAC-signed saves, speedhack detection
 
 ### Art Tools
 * [XdUnityUI](https://github.com/itouh2-i0plus/XdUnityUI) - AdobeXd to UnityUI converter
@@ -149,6 +150,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [Unity Psd Importer](https://github.com/ChemiKhazi/UnityPsdImporter) - Advanced PSD importer for Unity3D
 * [StableDiffusionUnityTools](https://github.com/KonH/StableDiffusionUnityTools) - Editor assets generation via Stable Diffusion
 * [Unity UI Exporter for Affinity](https://github.com/matbcontrol/affinity-ui-exporter) - Affinity (by Canva) designs to Unity UI (uGUI) prefabs with live TextMeshPro text
+* [Synth Texture Map Generator](https://github.com/ibrahiimbas/synth-texture-map-generator) - Unity Editor tool that generates normal, smoothness, occlusion and metallic maps from a single texture, with a live lit preview.
 
 ### Asset Bundle / Addressable Assets
 * [YooAsset](https://github.com/tuyoogame/YooAsset) - unity3d resources management system
@@ -634,6 +636,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [open-netcode](https://github.com/polartron/open-netcode) - Open Netcode is a feature rich networking package for Unity DOTS.
 * [EntityNetworkingSystems](https://github.com/AncientEntity/EntityNetworkingSystems) - A networking framework for Unity.
 * [promul](https://github.com/jacksonrakena/promul) - An open-source networking & relay implementation for Unity Netcode for GameObjects
+* [SplatterVault Unity SDK](https://github.com/splattervault/unity-sdk) - Start, claim and stop dedicated game servers per match (warm pools, about 20 regions, browser wss), plus player sign-in, player data and a store. Includes a Unity Matchmaker allocator (Cloud Code).
 
 ### Node Graph
 * [xNode](https://github.com/Siccity/xNode) - Lets you view and edit node graphs inside Unity
@@ -692,6 +695,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Edgar-Unity](https://github.com/OndrejNepozitek/Edgar-Unity) - Unity Procedural Level Generator
 * [InstantPipes](https://github.com/leth4/InstantPipes) - Unity editor tool for quickly generating pipes—with pathfinding
 * [makegeo](https://github.com/kurtdekker/makegeo) - Make Geometry - Procedural Unity3D Geometry
+* [Humagen](https://github.com/kirill01212/humagen) - Procedural character generator for Unity 6: rigged humanoid characters from height and BMI, with faces, hairstyles and clothing fitted to each body, in the editor or at runtime (GPL-3.0; commercial license for closed-source games)
 
 ### Pooling System
 * [kPooling](https://github.com/Kink3d/kPooling) - Customizable Object Pooling for Unity
@@ -949,11 +953,13 @@ A gc-free closure implementation for unity
 * [Aseprite](https://www.aseprite.org/) - Animated sprite editor & pixel art tool.
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
+* [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Agent skills for Claude Code, Cursor and Codex that design NPC relationships, social simulation and branching quests before you build them in Unity (Paid).
 * [Gridwright](https://gridwright.dev/) - 41 browser tools for 2D game art (tilesets and autotiles, sprite sheets, palettes, pixel art, maps, bitmap fonts) plus 148 pixel-art asset packs (Paid, with free demos).
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
 * [Mixamo](https://www.mixamo.com/) - Free to use animation mixing tool with free animations. Not allowed to use in open source projects.
 * [SpriteSheetGen](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser tools that convert GIF and MP4/WebM clips into uniform 2D sprite sheets, slice sheets back into transparent GIFs and pack PNG frames into an atlas with JSON frame data; nothing is uploaded, and the regular PNG grids import straight into the Sprite Editor in Multiple mode (AI generator is freemium).
+* [Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite) - Browser tool for generating character sprites, pixel art scenes and animation frames from text prompts (Freemium).
 
 ### Audio
 
