@@ -576,6 +576,7 @@ Custom Nav Mesh Avoidance to replace default one in Unity.
 * [XRef](https://github.com/alex09x/xref) - Command-line decompiler for IL2CPP and Mono builds: names methods, fields and strings from global-metadata.dat, prints class layouts and pseudo-C/C#.
 * [AssetStudio](https://github.com/Perfare/AssetStudio) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
 * [UtinyRipper](https://github.com/mafaca/UtinyRipper) - GUI and API library for working with Engine assets, serialized and bundle files.
+* [unity-extractor](https://github.com/maged15/unity-extractor) - Turns a built Unity game back into a Unity project: scenes, prefabs, shaders as HLSL, animations and C# source. Mono games, Il2Cpp experimental.
 * [MelonLoader](https://github.com/LavaGang/MelonLoader) - The World's First Universal Mod Loader for Unity Games that is Compatible with both Il2Cpp and Mono.
 * [UnityDoorstop](https://github.com/NeighTools/UnityDoorstop) - Doorstop -- run C# before Unity does!
 * [MonoHook](https://github.com/Misaka-Mikoto-Tech/MonoHook) - hook C# method at runtime without modify dll file (such as UnityEditor.dll)
