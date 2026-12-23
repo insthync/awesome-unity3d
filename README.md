@@ -693,6 +693,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Edgar-Unity](https://github.com/OndrejNepozitek/Edgar-Unity) - Unity Procedural Level Generator
 * [InstantPipes](https://github.com/leth4/InstantPipes) - Unity editor tool for quickly generating pipes—with pathfinding
 * [makegeo](https://github.com/kurtdekker/makegeo) - Make Geometry - Procedural Unity3D Geometry
+* [Humagen](https://github.com/kirill01212/humagen) - Procedural character generator for Unity 6: rigged humanoid characters from height and BMI, with faces, hairstyles and clothing fitted to each body, in the editor or at runtime (GPL-3.0; commercial license for closed-source games)
 
 ### Pooling System
 * [kPooling](https://github.com/Kink3d/kPooling) - Customizable Object Pooling for Unity
