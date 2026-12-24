@@ -117,6 +117,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [unity-cli-plugin](https://github.com/niqibiao/unity-cli-plugin) - AI coding agent plugin for Unity Editor supporting Claude Code and Codex CLI. 40+ commands for scene editing, components, assets, screenshots, and profiling; falls back to a full Roslyn C# REPL via unity-csharpconsole.
 * [Satura Space](https://github.com/saturadev/satura-space) - Desktop app where coding agents open a Tuner on one object in Unity's real Inspector and test multiplayer in up to three clone editors, with a phone web app to tune and check on them.
 * [unity-ai-agent-rules](https://github.com/scoyoc5/unity-ai-agent-rules) - Cursor rules and AGENTS.md that stop common AI coding mistakes in Unity: missing `using` lines, made-up APIs, and Unity 6 vs 2022 LTS API mixups.
+* [UnityLab](https://github.com/ngdinhanh/UnityLab) - Free, Apache-2.0 Unity MCP server (39 tools) and live C# Hot Reload for Windows 10/11 x64, supporting Unity 2021.3 LTS, 2022.3 LTS, and Unity 6.
 
 ### Analyzer
 * [UnityHeapExplorer](https://github.com/pschraut/UnityHeapExplorer) - A Memory Profiler, Debugger and Analyzer for Unity 2019.3 and newer.
