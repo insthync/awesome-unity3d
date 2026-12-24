@@ -956,10 +956,13 @@ A gc-free closure implementation for unity
 * [AssetForge](https://kenney.itch.io/assetforge) - Easily create simple assets in seconds (Paid).
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
 * [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Agent skills for Claude Code, Cursor and Codex that design NPC relationships, social simulation and branching quests before you build them in Unity (Paid).
+* [Grabbit 2](https://jungleteam.org/grabbit/) - Physics prop placement and convex collider generation in the Unity 6 Editor (Paid).
 * [Gridwright](https://gridwright.dev/) - 41 browser tools for 2D game art (tilesets and autotiles, sprite sheets, palettes, pixel art, maps, bitmap fonts) plus 148 pixel-art asset packs (Paid, with free demos).
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
 * [Mixamo](https://www.mixamo.com/) - Free to use animation mixing tool with free animations. Not allowed to use in open source projects.
+* [MonKey](https://jungleteam.org/monkey/) - Command palette for the Unity Editor with 130+ commands (Paid).
+* [Octoputs](https://jungleteam.org/octoputs/) - Drag and drop, snapping, card hands and movement sequences for Unity 6, set up in the Inspector (Paid).
 * [SpriteSheetGen](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser tools that convert GIF and MP4/WebM clips into uniform 2D sprite sheets, slice sheets back into transparent GIFs and pack PNG frames into an atlas with JSON frame data; nothing is uploaded, and the regular PNG grids import straight into the Sprite Editor in Multiple mode (AI generator is freemium).
 * [Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite) - Browser tool for generating character sprites, pixel art scenes and animation frames from text prompts (Freemium).
 
