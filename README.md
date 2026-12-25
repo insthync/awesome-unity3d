@@ -960,6 +960,7 @@ A gc-free closure implementation for unity
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
 * [Mixamo](https://www.mixamo.com/) - Free to use animation mixing tool with free animations. Not allowed to use in open source projects.
+* [Sprite Sheet Cutter](https://spritesheetcutter.com/) - Free browser sprite sheet slicer, auto-splitter for uneven AI sprite sheets, fake checkerboard remover, and bottom-center foot-baseline aligner that exports uniform transparent PNG grids ready for Unity Sprite Editor (Multiple mode), TexturePacker JSON, ZIP, or GIF; files stay local in the browser with zero uploads (optional Cloud AI single-frame fix is freemium).
 * [SpriteSheetGen](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser tools that convert GIF and MP4/WebM clips into uniform 2D sprite sheets, slice sheets back into transparent GIFs and pack PNG frames into an atlas with JSON frame data; nothing is uploaded, and the regular PNG grids import straight into the Sprite Editor in Multiple mode (AI generator is freemium).
 * [Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite) - Browser tool for generating character sprites, pixel art scenes and animation frames from text prompts (Freemium).
 
