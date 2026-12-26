@@ -181,6 +181,7 @@ A categorized collection of awesome opensource unity3d resources (including some
 * [Builds-Manager](https://github.com/SkS-GameDev/Builds-Manager) - A tool to accelerate game build creation for multiple platforms and simplify Scripting Define Symbols across builds
 * [unitycn](https://github.com/wang1559458306/unitycn) - Download Unity 6/7 editors and build modules in mainland China without a VPN; bypasses the Unity CDN region redirect with public APIs and chunked concurrent downloads.
 * [unity-missing-script-finder](https://github.com/ntoledo319/unity-missing-script-finder) - Zero-dependency Python CLI to detect missing script references (`m_Script` GUIDs) in Unity `.unity` scenes and `.prefab` YAML files for CI pipelines without opening the Unity Editor.
+* [SwarmPatch](https://github.com/lofnyy/swarmpatch) - Self-update library for desktop builds (UPM package, MIT): players download signed delta updates from each other, with your own server as the fallback.
 
 ### Camera
 * [Unity Pixel Camera](https://github.com/ChemiKhazi/UnityPixelCamera) - A resolution independent pixel perfect camera for Unity
