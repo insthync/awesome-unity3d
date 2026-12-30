@@ -940,6 +940,7 @@ A gc-free closure implementation for unity
 * [Armedunity](https://armedunity.com/) - Shooter focused forum
 * [itch.io](https://itch.io/game-assets)
 * [CSAF Core Systems Asset Factory](https://csassetfactory.com/?utm_source=github_awesome_unity3d&utm_medium=referral&utm_campaign=awesome_list) - Game asset studio catalogue: tilesets, sprite packs, sound effects, music, UI kits and PSX low poly 3D characters, with free samplers. Made with AI assisted tools, disclosed on every page.
+* [Lantern & Rocket](https://samautogear-commits.github.io/game-assets/) - Low poly 3D models (home, town, space, dungeon, nature), effect sprite sheets, skies, PBR surfaces and sounds. Free samples of every pack, whole packs are $1. Computed by code written with AI help.
 * [Free Game Dev Assets](https://tmhsdigital.github.io/Free-Game-Dev-Assets/) - Catalog of free game assets and tools, each licence quoted from its source and dated, with a filter for what works in Unity.
 * [Game Dev Market](https://www.gamedevmarket.net/)
 * [HyperCodeStore](https://hyper-code-store.com/) - Marketplace for complete Unity game templates and editor tools sold with full C# source; listings are human-reviewed.
