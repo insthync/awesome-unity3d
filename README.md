@@ -966,6 +966,8 @@ A gc-free closure implementation for unity
 * [SpriteSheetGen](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser tools that convert GIF and MP4/WebM clips into uniform 2D sprite sheets, slice sheets back into transparent GIFs and pack PNG frames into an atlas with JSON frame data; nothing is uploaded, and the regular PNG grids import straight into the Sprite Editor in Multiple mode (AI generator is freemium).
 * [Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite) - Browser tool for generating character sprites, pixel art scenes and animation frames from text prompts (Freemium).
 
+* [Unity Text Extractor](https://unitytextextractor.tech/) - Standalone Windows tool that extracts hardcoded strings from Unity C# scripts, prefabs, scenes and .asset files into one translation-ready CSV with file and line numbers; no Unity Editor needed and doesn't modify the project (Freemium).
+
 ### Audio
 
 * [Sonniss GDC 2018 Pack](https://sonniss.com/gameaudiogdc18/) - Free to use 30GB worth of audio files
