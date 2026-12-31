@@ -959,6 +959,7 @@ A gc-free closure implementation for unity
 * [BFXR](https://www.bfxr.net/) - Make sound effects for computer games (Flash required)
 * [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Agent skills for Claude Code, Cursor and Codex that design NPC relationships, social simulation and branching quests before you build them in Unity (Paid).
 * [Cosindra Free Animations](https://cosindra.ai/motionsmith/free-animations/unity) - Over 1,300 AI-generated character animations; the FBX imports as Humanoid in Unity 2022.3 and Unity 6, with fingers mapped by hand. One take of each is free with an account, up to 5 a day. Commercial games allowed, raw files not allowed in public repositories (Freemium).
+* [CreaseRay](https://roamloop.github.io/creaseray/#en) - Free browser tool that turns a photo or OBJ mesh into a PNG texture for a corner billboard. Use the indicated split to map it across two Unity quads for a fixed camera.
 * [Gridwright](https://gridwright.dev/) - 41 browser tools for 2D game art (tilesets and autotiles, sprite sheets, palettes, pixel art, maps, bitmap fonts) plus 148 pixel-art asset packs (Paid, with free demos).
 * [MagicaVoxel](https://ephtracy.github.io/) Free to use Voxel editor (even for commercial).
 * [Mint Polygon Reducer](https://mint.gg/polygon-reducer) - Free in-browser mesh simplifier for GLB, OBJ, STL and 3MF files with a wireframe compare view; useful for cutting triangle counts before importing into Unity.
